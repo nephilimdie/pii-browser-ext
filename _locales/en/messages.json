@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Pseudora"
+    "message": "Pseudora — Redact personal data, screenshots & text"
   },
   "extDescription": {
-    "message": "Strip names, emails, IBANs and tax IDs from your prompt before ChatGPT, Claude or Gemini ever sees it."
+    "message": "Hide names, emails, tax IDs, IBANs and faces in screenshots (Alt+Shift+S), images and text before ChatGPT, Claude or Gemini."
   },
   "cmdAnonymize": {
     "message": "Anonymize the text or open the panel"

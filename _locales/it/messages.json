@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Pseudora"
+    "message": "Pseudora — Oscura dati personali, screenshot e testi"
   },
   "extDescription": {
-    "message": "Toglie nomi, email, IBAN e codici fiscali dal testo prima che ChatGPT, Claude o Gemini lo ricevano."
+    "message": "Copre nomi, CF, IBAN e volti in screenshot (Alt+Shift+S), immagini e testi prima di condividerli su ChatGPT, Claude o Gemini."
   },
   "cmdAnonymize": {
     "message": "Anonimizza il testo o apri il pannello"
